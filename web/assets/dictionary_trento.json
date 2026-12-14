@@ -4,7 +4,7 @@
   "utenza": "Domestica",
   "source_url": "https://dolomitiambiente.it/it/trento/domestica/raccolta-differenziata/riciclabolario",
   "pdf_url": "https://dolomitiambiente.it/files/modulistica/34/normal/260901_riciclabolario_web.pdf",
-  "scraped_at": "2026-11-24T07:48:25.646542+00:00",
+  "scraped_at": "2026-12-14T23:38:44.278324+00:00",
   "model_name": "SigLIP 2 Base",
   "model_hf_id": "google/siglip2-base-patch16-224",
   "model_license": "Apache-2.0",
@@ -49,7 +49,7 @@
       "short_label": "Farmacia",
       "color_hex": "#0F766E",
       "text_color_hex": "#FFFFFF",
-      "source_color_hex": "#84b654",
+      "source_color_hex": "#4e7a27",
       "sf_symbol": "cross.case.fill",
       "guidance_it": "Conferire negli appositi contenitori presso le farmacie."
     },
