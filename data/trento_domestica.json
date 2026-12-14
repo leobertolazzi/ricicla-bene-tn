@@ -4,7 +4,7 @@
   "utenza": "Domestica",
   "source_url": "https://dolomitiambiente.it/it/trento/domestica/raccolta-differenziata/riciclabolario",
   "pdf_url": "https://dolomitiambiente.it/files/modulistica/34/normal/260901_riciclabolario_web.pdf",
-  "scraped_at": "2026-11-24T07:48:25.646542+00:00",
+  "scraped_at": "2026-12-14T23:38:44.278324+00:00",
   "item_count": 432,
   "bins": [
     {
@@ -25,7 +25,7 @@
     {
       "id": 4,
       "label": "FARMACIA",
-      "color_hex": "#84b654"
+      "color_hex": "#4e7a27"
     },
     {
       "id": 5,
